@@ -1,0 +1,15 @@
+{
+  // Ignore unknown at-rules (Tailwind directives) so the built-in CSS validator
+  // doesn't flag @tailwind and @apply during development.
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+
+  // Help Tailwind IntelliSense work in JS/JSX/HTML files
+  "tailwindCSS.includeLanguages": {
+    "javascript": "javascript",
+    "javascriptreact": "javascript",
+    "html": "html",
+    "plaintext": "html"
+  }
+}

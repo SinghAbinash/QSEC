@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+# Optional: qiskit packages to enable real IBM Quantum runs. Installing these can be large.
+# qiskit
+# qiskit-ibm-runtime
